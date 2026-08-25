@@ -4,18 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Aosika Furniture | Italian Craftsmanship, Chinese Excellence</title>
+<title>Aosika Furniture | Modern Furniture Manufacturer</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
-:root {
-    --cream:#f5f0eb;
-    --brown:#2c1810;
-    --gold:#c9a959;
+:root{
     --white:#ffffff;
-    --gray:#d8d8d8;
+    --light:#f5f5f5;
+    --gray:#333333;
+    --black:#000000;
 }
 
 
@@ -33,70 +32,82 @@ html{
 
 body{
     font-family:'Montserrat',sans-serif;
-    background:var(--cream);
-    color:var(--brown);
+    color:var(--gray);
+    background:var(--white);
 }
 
 
 h1,h2,h3{
     font-family:'Playfair Display',serif;
+    color:var(--black);
 }
 
 
-/* NAV */
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* ================= HEADER ================= */
 
 header{
     position:fixed;
-    width:100%;
     top:0;
-    z-index:1000;
-    background:rgba(245,240,235,.95);
-    backdrop-filter:blur(10px);
+    left:0;
+    width:100%;
+    background:white;
+    z-index:999;
+    border-bottom:1px solid #eee;
 }
 
 
 .navbar{
-    max-width:1200px;
+    max-width:1300px;
+    height:85px;
     margin:auto;
-    height:90px;
     display:flex;
-    align-items:center;
     justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
 }
 
 
 .logo{
-    position:absolute;
-    left:50%;
-    transform:translateX(-50%);
     font-size:28px;
-    letter-spacing:3px;
-    font-family:'Playfair Display';
+    letter-spacing:4px;
     font-weight:600;
+    color:#000;
 }
 
 
-.nav-links{
+.nav-menu{
     display:flex;
-    gap:40px;
+    gap:45px;
 }
 
 
-.nav-links a{
-    text-decoration:none;
-    color:var(--brown);
+.nav-menu a{
     font-size:14px;
     letter-spacing:1px;
     transition:.3s;
 }
 
 
-.nav-links a:hover{
-    color:var(--gold);
+.nav-menu a:hover{
+    color:#777;
 }
 
 
-/* HERO */
+.menu-btn{
+    display:none;
+    font-size:26px;
+    cursor:pointer;
+}
+
+
+
+/* ================= HERO ================= */
 
 .hero{
 
@@ -104,8 +115,8 @@ header{
 
     background:
     linear-gradient(
-    rgba(44,24,16,.45),
-    rgba(44,24,16,.45)
+    rgba(0,0,0,.25),
+    rgba(0,0,0,.25)
     ),
     #999;
 
@@ -114,89 +125,93 @@ header{
     align-items:center;
     text-align:center;
     color:white;
-}
 
-
-.hero-content{
-    animation:fadeUp 1.5s ease;
 }
 
 
 .hero h1{
-    font-size:70px;
-    margin-bottom:20px;
+
+    font-size:75px;
+    color:white;
+    letter-spacing:3px;
+    animation:fadeUp 1.2s;
+
 }
 
 
 .hero p{
+
+    margin-top:25px;
     font-size:20px;
-    letter-spacing:3px;
-    margin-bottom:40px;
+    letter-spacing:4px;
+    animation:fadeUp 1.5s;
+
 }
 
 
-.btn{
-    display:inline-block;
-    padding:15px 40px;
-    border:1px solid var(--gold);
-    color:white;
-    text-decoration:none;
-    transition:.4s;
-}
 
+/* ================= COMMON ================= */
 
-.btn:hover{
-    background:var(--gold);
-}
-
-
-/* COMMON */
 
 section{
+
     padding:100px 8%;
+
 }
 
 
 .section-title{
+
     text-align:center;
     margin-bottom:60px;
+
 }
 
 
 .section-title h2{
-    font-size:42px;
+
+    font-size:45px;
+
 }
 
 
-.section-title span{
-    color:var(--gold);
+.section-title p{
+
+    margin-top:15px;
+
 }
 
 
-/* PRODUCTS */
+
+/* ================= PRODUCTS ================= */
 
 
 .products{
+
     display:grid;
     grid-template-columns:repeat(5,1fr);
     gap:25px;
+
 }
 
 
 .product-card{
 
-    background:white;
-    transition:.5s;
+    overflow:hidden;
+    background:#fff;
+    transition:.4s;
 
 }
 
 
 .product-card:hover{
-    transform:translateY(-10px);
+
+    transform:scale(1.04);
+
 }
 
 
-.product-img{
+.product-image{
 
     height:280px;
     background:#ccc;
@@ -204,28 +219,86 @@ section{
 }
 
 
-.product-info{
-    padding:25px;
+.product-card h3{
+
     text-align:center;
-}
-
-
-.product-info h3{
-    font-size:24px;
-    margin-bottom:10px;
-}
-
-
-/* ABOUT */
-
-.about{
-
-    background:#fff;
+    padding:25px 10px;
+    font-size:22px;
 
 }
 
 
-.values{
+
+
+
+/* ================= ABOUT ================= */
+
+
+.about-container{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+
+}
+
+
+.about-image{
+
+    height:500px;
+    background:#ccc;
+
+}
+
+
+.about-text h2{
+
+    font-size:45px;
+    margin-bottom:25px;
+
+}
+
+
+.about-text p{
+
+    line-height:2;
+    margin-bottom:30px;
+
+}
+
+
+.btn{
+
+    display:inline-block;
+    padding:15px 40px;
+    border:1px solid #000;
+    transition:.3s;
+
+}
+
+
+.btn:hover{
+
+    background:#000;
+    color:white;
+
+}
+
+
+
+
+/* ================= ADVANTAGE ================= */
+
+
+.advantages{
+
+    background:var(--light);
+
+}
+
+
+.adv-grid{
 
     display:grid;
     grid-template-columns:repeat(4,1fr);
@@ -234,7 +307,7 @@ section{
 }
 
 
-.value-card{
+.adv-item{
 
     text-align:center;
     padding:40px 20px;
@@ -242,68 +315,84 @@ section{
 }
 
 
-.value-card h3{
+.icon{
 
-    color:var(--gold);
-    margin-bottom:15px;
-    font-size:26px;
+    width:70px;
+    height:70px;
+    background:#ddd;
+    border-radius:50%;
+    margin:0 auto 25px;
 
 }
 
 
-/* CONTACT */
+.adv-item h3{
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+/* ================= CONTACT ================= */
+
 
 .contact-container{
 
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:60px;
+    gap:70px;
 
 }
 
 
-.contact-info h3{
+.contact-info h2{
 
-    margin-bottom:25px;
+    font-size:45px;
+    margin-bottom:30px;
 
 }
 
 
 .contact-info p{
 
-    margin-bottom:15px;
+    margin-bottom:18px;
 
 }
+
 
 
 form{
 
     display:flex;
     flex-direction:column;
-    gap:15px;
+    gap:20px;
 
 }
 
 
 input,textarea{
 
-    padding:15px;
+    padding:18px;
     border:1px solid #ddd;
-    background:white;
     font-family:inherit;
 
 }
 
 
 textarea{
-    height:120px;
+
+    height:150px;
+
 }
 
 
 button{
 
-    padding:15px;
-    background:var(--brown);
+    padding:18px;
+    background:#000;
     color:white;
     border:none;
     cursor:pointer;
@@ -313,29 +402,44 @@ button{
 
 button:hover{
 
-    background:var(--gold);
+    background:#333;
 
 }
 
 
-/* FOOTER */
+
+
+/* ================= FOOTER ================= */
+
 
 footer{
 
-    background:var(--brown);
+    background:#000;
     color:white;
+    padding:40px 8%;
     text-align:center;
-    padding:35px;
 
 }
 
 
-footer span{
-    color:var(--gold);
+footer nav{
+
+    margin-top:20px;
+
 }
 
 
-/* ANIMATION */
+footer nav a{
+
+    margin:0 15px;
+    font-size:14px;
+
+}
+
+
+
+
+/* ================= ANIMATION ================= */
 
 
 .fade{
@@ -347,7 +451,7 @@ footer span{
 }
 
 
-.fade.show{
+.fade.active{
 
     opacity:1;
     transform:none;
@@ -355,7 +459,25 @@ footer span{
 }
 
 
-/* RESPONSIVE */
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:none;
+    }
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
 
 
 @media(max-width:1000px){
@@ -368,57 +490,66 @@ grid-template-columns:repeat(2,1fr);
 }
 
 
-.values{
+.adv-grid{
 
 grid-template-columns:repeat(2,1fr);
 
 }
 
-}
-
-
-
-@media(max-width:700px){
-
-
-.navbar{
-
-justify-content:center;
 
 }
 
 
-.nav-links{
 
+@media(max-width:768px){
+
+
+.nav-menu{
+
+position:absolute;
+top:85px;
+left:0;
+width:100%;
+background:white;
+flex-direction:column;
+text-align:center;
+padding:30px;
 display:none;
 
 }
 
 
-.logo{
+.nav-menu.show{
 
-font-size:24px;
+display:flex;
+
+}
+
+
+.menu-btn{
+
+display:block;
 
 }
 
 
 .hero h1{
 
-font-size:42px;
+font-size:45px;
 
 }
 
 
-.hero p{
+.about-container,
+.contact-container{
 
-font-size:16px;
+grid-template-columns:1fr;
 
 }
 
 
 .products,
-.values,
-.contact-container{
+.adv-grid{
 
 grid-template-columns:1fr;
 
@@ -431,6 +562,7 @@ padding:70px 5%;
 
 }
 
+
 }
 
 
@@ -442,24 +574,31 @@ padding:70px 5%;
 <body>
 
 
+
 <header>
 
 <div class="navbar">
-
-<nav class="nav-links">
-<a href="#home">Home</a>
-<a href="#collections">Collections</a>
-</nav>
-
 
 <div class="logo">
 AOSIKA
 </div>
 
 
-<nav class="nav-links">
+<div class="menu-btn" onclick="toggleMenu()">
+☰
+</div>
+
+
+<nav class="nav-menu" id="navMenu">
+
+<a href="#home">Home</a>
+
+<a href="#products">Products</a>
+
 <a href="#about">About Us</a>
+
 <a href="#contact">Contact</a>
+
 </nav>
 
 
@@ -469,19 +608,17 @@ AOSIKA
 
 
 
+
+
 <!-- HERO -->
 
 <section class="hero" id="home">
 
-<div class="hero-content">
+<div>
 
 <h1>Aosika Furniture</h1>
 
-<p>Italian Craftsmanship, Chinese Excellence</p>
-
-<a class="btn" href="#collections">
-Explore Collection
-</a>
+<p>Italian Inspiration · Chinese Excellence</p>
 
 </div>
 
@@ -490,15 +627,18 @@ Explore Collection
 
 
 
-<!-- COLLECTIONS -->
+
+<!-- PRODUCTS -->
 
 
-<section id="collections" class="fade">
+<section id="products" class="fade">
 
 
 <div class="section-title">
 
-<h2>Our <span>Collections</span></h2>
+<h2>Our Products</h2>
+
+<p>Premium furniture solutions for modern living spaces</p>
 
 </div>
 
@@ -508,51 +648,47 @@ Explore Collection
 
 
 <div class="product-card">
-<div class="product-img"></div>
-<div class="product-info">
+
+<div class="product-image"></div>
+
 <h3>Dining Tables & Chairs</h3>
-<p>Elegant dining solutions</p>
-</div>
-</div>
 
+</div>
 
 
 <div class="product-card">
-<div class="product-img"></div>
-<div class="product-info">
+
+<div class="product-image"></div>
+
 <h3>Lounge Chairs</h3>
-<p>Comfort with Italian style</p>
-</div>
-</div>
 
+</div>
 
 
 <div class="product-card">
-<div class="product-img"></div>
-<div class="product-info">
+
+<div class="product-image"></div>
+
 <h3>Sofas</h3>
-<p>Luxury living experience</p>
-</div>
-</div>
 
+</div>
 
 
 <div class="product-card">
-<div class="product-img"></div>
-<div class="product-info">
+
+<div class="product-image"></div>
+
 <h3>Beds</h3>
-<p>Premium bedroom furniture</p>
-</div>
-</div>
 
+</div>
 
 
 <div class="product-card">
-<div class="product-img"></div>
-<div class="product-info">
+
+<div class="product-image"></div>
+
 <h3>Stone Tables</h3>
-<p>Modern natural materials</p>
-</div>
+
 </div>
 
 
@@ -566,49 +702,38 @@ Explore Collection
 
 <!-- ABOUT -->
 
-<section id="about" class="about fade">
+
+<section id="about" class="fade">
 
 
-<div class="section-title">
-
-<h2>Our <span>Philosophy</span></h2>
-
-</div>
+<div class="about-container">
 
 
-<p style="text-align:center;max-width:900px;margin:auto;line-height:2;">
+<div class="about-image"></div>
 
-Foshan Aosika Furniture integrates research, design, manufacturing and sales.
-We create premium furniture combining Italian inspiration with Chinese manufacturing excellence.
-Our mission is to deliver innovative designs, superior quality and reliable service.
+
+
+<div class="about-text">
+
+<h2>About Aosika Furniture</h2>
+
+
+<p>
+
+Foshan Aosika Furniture is an integrated furniture manufacturer specializing in research, design, production and sales.
+
+We provide high-quality furniture including dining tables and chairs, lounge chairs, sofas, beds and stone tables.
+
+With the philosophy of innovation, excellence, continuous improvement and integrity, we are committed to delivering reliable quality and customer satisfaction.
 
 </p>
 
 
-<div class="values">
+<a class="btn">
+Learn More
+</a>
 
 
-<div class="value-card">
-<h3>Innovation</h3>
-<p>Creative concepts and modern design thinking.</p>
-</div>
-
-
-<div class="value-card">
-<h3>Excellence</h3>
-<p>Continuous improvement and pursuit of perfection.</p>
-</div>
-
-
-<div class="value-card">
-<h3>Integrity</h3>
-<p>Trustworthy partnerships and honest operation.</p>
-</div>
-
-
-<div class="value-card">
-<h3>Quality</h3>
-<p>Quality is our first priority.</p>
 </div>
 
 
@@ -621,17 +746,87 @@ Our mission is to deliver innovative designs, superior quality and reliable serv
 
 
 
-<!-- CONTACT -->
+
+<!-- ADVANTAGE -->
 
 
-<section id="contact" class="fade">
+<section class="advantages fade">
 
 
 <div class="section-title">
 
-<h2>Contact <span>Us</span></h2>
+<h2>Our Advantages</h2>
 
 </div>
+
+
+
+<div class="adv-grid">
+
+
+<div class="adv-item">
+
+<div class="icon"></div>
+
+<h3>Design & R&D</h3>
+
+<p>Creative furniture development and professional design.</p>
+
+</div>
+
+
+
+<div class="adv-item">
+
+<div class="icon"></div>
+
+<h3>Manufacturing</h3>
+
+<p>Advanced production capability and skilled craftsmanship.</p>
+
+</div>
+
+
+
+<div class="adv-item">
+
+<div class="icon"></div>
+
+<h3>Quality Control</h3>
+
+<p>Quality is always our first priority.</p>
+
+</div>
+
+
+
+<div class="adv-item">
+
+<div class="icon"></div>
+
+<h3>Integrity</h3>
+
+<p>Building long-term trust with customers worldwide.</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact" class="fade">
 
 
 <div class="contact-container">
@@ -639,23 +834,21 @@ Our mission is to deliver innovative designs, superior quality and reliable serv
 
 <div class="contact-info">
 
-<h3>Aosika Furniture</h3>
+<h2>Contact Us</h2>
+
 
 <p>
-Address:
 Foshan City, Guangdong Province, China
 </p>
 
 
 <p>
-Email:
-info@aosikafurniture.com
+Email: info@aosikafurniture.com
 </p>
 
 
 <p>
-Phone:
-+86 000 0000 0000
+Phone: +86 000 0000 0000
 </p>
 
 
@@ -665,14 +858,17 @@ Phone:
 
 <form>
 
-<input type="text" placeholder="Your Name">
+<input type="text" placeholder="Name">
 
-<input type="email" placeholder="Your Email">
 
-<textarea placeholder="Your Message"></textarea>
+<input type="email" placeholder="Email">
+
+
+<textarea placeholder="Message"></textarea>
+
 
 <button>
-Send Message
+Submit
 </button>
 
 
@@ -688,14 +884,34 @@ Send Message
 
 
 
+
 <footer>
 
+
+<h3>AOSIKA Furniture</h3>
+
+
 <p>
-© 2026 Aosika Furniture.
-<span>Italian Craftsmanship, Chinese Excellence</span>
+© 2026 Aosika Furniture. All Rights Reserved.
 </p>
 
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#products">Products</a>
+
+<a href="#about">About</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+
 </footer>
+
+
 
 
 
@@ -704,13 +920,24 @@ Send Message
 <script>
 
 
-const observer = new IntersectionObserver(entries=>{
+function toggleMenu(){
 
-entries.forEach(entry=>{
+document
+.getElementById("navMenu")
+.classList.toggle("show");
 
-if(entry.isIntersecting){
+}
 
-entry.target.classList.add("show");
+
+
+const observer = new IntersectionObserver(
+(entries)=>{
+
+entries.forEach(item=>{
+
+if(item.isIntersecting){
+
+item.target.classList.add("active");
 
 }
 
