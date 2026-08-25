@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aosika Furniture | Italian Craftsmanship, Chinese Excellence</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --cream:#f5f0eb;
+    --brown:#2c1810;
+    --gold:#c9a959;
+    --white:#ffffff;
+    --gray:#d8d8d8;
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:var(--cream);
+    color:var(--brown);
+}
+
+
+h1,h2,h3{
+    font-family:'Playfair Display',serif;
+}
+
+
+/* NAV */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(245,240,235,.95);
+    backdrop-filter:blur(10px);
+}
+
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    height:90px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+
+.logo{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:28px;
+    letter-spacing:3px;
+    font-family:'Playfair Display';
+    font-weight:600;
+}
+
+
+.nav-links{
+    display:flex;
+    gap:40px;
+}
+
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--brown);
+    font-size:14px;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+
+.nav-links a:hover{
+    color:var(--gold);
+}
+
+
+/* HERO */
+
+.hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(44,24,16,.45),
+    rgba(44,24,16,.45)
+    ),
+    #999;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+
+.hero-content{
+    animation:fadeUp 1.5s ease;
+}
+
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+
+.hero p{
+    font-size:20px;
+    letter-spacing:3px;
+    margin-bottom:40px;
+}
+
+
+.btn{
+    display:inline-block;
+    padding:15px 40px;
+    border:1px solid var(--gold);
+    color:white;
+    text-decoration:none;
+    transition:.4s;
+}
+
+
+.btn:hover{
+    background:var(--gold);
+}
+
+
+/* COMMON */
+
+section{
+    padding:100px 8%;
+}
+
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+
+.section-title h2{
+    font-size:42px;
+}
+
+
+.section-title span{
+    color:var(--gold);
+}
+
+
+/* PRODUCTS */
+
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+}
+
+
+.product-card{
+
+    background:white;
+    transition:.5s;
+
+}
+
+
+.product-card:hover{
+    transform:translateY(-10px);
+}
+
+
+.product-img{
+
+    height:280px;
+    background:#ccc;
+
+}
+
+
+.product-info{
+    padding:25px;
+    text-align:center;
+}
+
+
+.product-info h3{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+
+/* ABOUT */
+
+.about{
+
+    background:#fff;
+
+}
+
+
+.values{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+
+}
+
+
+.value-card{
+
+    text-align:center;
+    padding:40px 20px;
+
+}
+
+
+.value-card h3{
+
+    color:var(--gold);
+    margin-bottom:15px;
+    font-size:26px;
+
+}
+
+
+/* CONTACT */
+
+.contact-container{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+
+}
+
+
+.contact-info h3{
+
+    margin-bottom:25px;
+
+}
+
+
+.contact-info p{
+
+    margin-bottom:15px;
+
+}
+
+
+form{
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+input,textarea{
+
+    padding:15px;
+    border:1px solid #ddd;
+    background:white;
+    font-family:inherit;
+
+}
+
+
+textarea{
+    height:120px;
+}
+
+
+button{
+
+    padding:15px;
+    background:var(--brown);
+    color:white;
+    border:none;
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:var(--gold);
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+    background:var(--brown);
+    color:white;
+    text-align:center;
+    padding:35px;
+
+}
+
+
+footer span{
+    color:var(--gold);
+}
+
+
+/* ANIMATION */
+
+
+.fade{
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+
+}
+
+
+.fade.show{
+
+    opacity:1;
+    transform:none;
+
+}
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:1000px){
+
+
+.products{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+
+.values{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+@media(max-width:700px){
+
+
+.navbar{
+
+justify-content:center;
+
+}
+
+
+.nav-links{
+
+display:none;
+
+}
+
+
+.logo{
+
+font-size:24px;
+
+}
+
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+
+.hero p{
+
+font-size:16px;
+
+}
+
+
+.products,
+.values,
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+
+section{
+
+padding:70px 5%;
+
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="navbar">
+
+<nav class="nav-links">
+<a href="#home">Home</a>
+<a href="#collections">Collections</a>
+</nav>
+
+
+<div class="logo">
+AOSIKA
+</div>
+
+
+<nav class="nav-links">
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+</div>
+
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Aosika Furniture</h1>
+
+<p>Italian Craftsmanship, Chinese Excellence</p>
+
+<a class="btn" href="#collections">
+Explore Collection
+</a>
+
+</div>
+
+</section>
+
+
+
+
+<!-- COLLECTIONS -->
+
+
+<section id="collections" class="fade">
+
+
+<div class="section-title">
+
+<h2>Our <span>Collections</span></h2>
+
+</div>
+
+
+
+<div class="products">
+
+
+<div class="product-card">
+<div class="product-img"></div>
+<div class="product-info">
+<h3>Dining Tables & Chairs</h3>
+<p>Elegant dining solutions</p>
+</div>
+</div>
+
+
+
+<div class="product-card">
+<div class="product-img"></div>
+<div class="product-info">
+<h3>Lounge Chairs</h3>
+<p>Comfort with Italian style</p>
+</div>
+</div>
+
+
+
+<div class="product-card">
+<div class="product-img"></div>
+<div class="product-info">
+<h3>Sofas</h3>
+<p>Luxury living experience</p>
+</div>
+</div>
+
+
+
+<div class="product-card">
+<div class="product-img"></div>
+<div class="product-info">
+<h3>Beds</h3>
+<p>Premium bedroom furniture</p>
+</div>
+</div>
+
+
+
+<div class="product-card">
+<div class="product-img"></div>
+<div class="product-info">
+<h3>Stone Tables</h3>
+<p>Modern natural materials</p>
+</div>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about fade">
+
+
+<div class="section-title">
+
+<h2>Our <span>Philosophy</span></h2>
+
+</div>
+
+
+<p style="text-align:center;max-width:900px;margin:auto;line-height:2;">
+
+Foshan Aosika Furniture integrates research, design, manufacturing and sales.
+We create premium furniture combining Italian inspiration with Chinese manufacturing excellence.
+Our mission is to deliver innovative designs, superior quality and reliable service.
+
+</p>
+
+
+<div class="values">
+
+
+<div class="value-card">
+<h3>Innovation</h3>
+<p>Creative concepts and modern design thinking.</p>
+</div>
+
+
+<div class="value-card">
+<h3>Excellence</h3>
+<p>Continuous improvement and pursuit of perfection.</p>
+</div>
+
+
+<div class="value-card">
+<h3>Integrity</h3>
+<p>Trustworthy partnerships and honest operation.</p>
+</div>
+
+
+<div class="value-card">
+<h3>Quality</h3>
+<p>Quality is our first priority.</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact" class="fade">
+
+
+<div class="section-title">
+
+<h2>Contact <span>Us</span></h2>
+
+</div>
+
+
+<div class="contact-container">
+
+
+<div class="contact-info">
+
+<h3>Aosika Furniture</h3>
+
+<p>
+Address:
+Foshan City, Guangdong Province, China
+</p>
+
+
+<p>
+Email:
+info@aosikafurniture.com
+</p>
+
+
+<p>
+Phone:
++86 000 0000 0000
+</p>
+
+
+</div>
+
+
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>
+Send Message
+</button>
+
+
+</form>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+<p>
+© 2026 Aosika Furniture.
+<span>Italian Craftsmanship, Chinese Excellence</span>
+</p>
+
+</footer>
+
+
+
+
+
+<script>
+
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+
+document.querySelectorAll(".fade")
+.forEach(el=>observer.observe(el));
+
+
+
+</script>
+
+
+</body>
+</html>
